@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VÉRDEA | Cucina Tradizionale Toscana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">VÉRDEA </a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#chi-siamo">Chi Siamo</a></li>
+                <li><a href="#menu">Menù</a></li>
+                <li><a href="#galleria">Galleria</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+            <a href="#prenotazioni" class="nav-button">Prenota un Tavolo</a>
+        </nav>
+    </header>
+
+
+    <!--HERO SECTION-->
+    <section class="hero" id="home">
+        <h1>Benvenuti da VÉRDEA</h1>
+        <p>Un viaggio nei sapori autentici della Toscana.</p>
+        <a href="#menu" class="hero-button">Scopri il Menù</a>
+    </section>
+
+
+    <!-- CHI SIAMO SECTION -->
+    <section class="about" id="chi-siamo">
+        <div class="about-content">
+            <span>LA NOSTRA STORIA</span>
+            <h2>Un Luogo, Una Tradizione, Mille Sapori</h2>
+            <p>La nostra cucina nasce dall'amore per la terra toscana e dalle tradizioni di famiglia. Accogliamo ogni
+                ospite con piatti preparati con cura, ingredienti locali e il calore della vera ospitalità italiana.</p>
+        </div>
+        <div class="about-image">
+            <img src="images/tuscany-aboutcontent.jpg" alt="Ristorante tradizionale toscano">
+        </div>
+    </section>
+
+
+    <!--MENU SECTION-->
+
+    <section class="menu" id="menu">
+
+        <div class="menu-heading">
+            <span>LA NOSTRA CUCINA</span>
+            <h2>I Sapori della Tradizione Toscana</h2>
+        </div>
+        <!--menu categories-->
+        <div class="menu-categories">
+            <button class="menu-category" type="button" data-category="antipasti">
+                <img src="images/antipasti.jpg" alt="Antipasti Toscani">
+                <h3>Antipasti</h3>
+            </button>
+            <button class="menu-category" type="button" data-category="primi-piatti">
+                <img src="images/primi-piatti.jpg" alt="Primi Piatti Toscani">
+                <h3>Primi Piatti</h3>
+            </button>
+            <button class="menu-category" type="button" data-category="secondi-piatti">
+                <img src="images/secondipiatti.jpg" alt="Secondi Piatti Toscani">
+                <h3>Secondi Piatti</h3>
+            </button>
+            <button class="menu-category" type="button" data-category="dolci">
+                <img src="images/dolci.jpg" alt="Dolci Toscani">
+                <h3>Dolci</h3>
+            </button>
+        </div>
+
+
+        <div class="menu-dishes">
+
+            <!--antipasti-->
+            <div class="dish-category" id="antipasti">
+                <div class="dish-card">
+                    <img src="images/crostini-toscani.jpg" alt="Crostini Toscani">
+                    <div class="dish-card-content">
+                        <h3>Crostini Toscani</h3>
+                        <p>Pane tostato con crema di fegatini di pollo, capperi ed erbe aromatiche.</p>
+                    </div>
+
+
+                </div>
+                <div class="dish-card">
+                    <img src="images/panzanella-toscani.jpg" alt="Panzanella">
+                    <div class="dish-card-content">
+                        <h3>Panzanella</h3>
+                        <p>Insalata fresca con pane raffermo, pomodori maturi, cipolla rossa, basilico e olio
+                            extravergine d'oliva.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!--primi piatti-->
+            <div class="dish-category" id="primi-piatti">
+
+                <div class="dish-card">
+                    <img src="images/pici-toscani.jpg" alt="Pici all'Aglione">
+                    <div class="dish-card-content">
+                        <h3>Pici all'Aglione</h3>
+                        <p>Pasta fresca fatta a mano, condita con una salsa tradizionale toscana a base di pomodoro,
+                            aglio e olio extravergine d'oliva.</p>
+                    </div>
+                </div>
+
+
+                <div class="dish-card">
+                    <img src="images/papardelle.jpg" alt="Pappardelle al Cighiale">
+                    <div class="dish-card-content">
+                        <h3>Pappardelle al Cinghiale</h3>
+                        <p>Tradizionali pappardelle fatte a mano, servite con un ricco ragù di cinghiale cotto
+                            lentamente con vino rosso, pomodoro ed erbe aromatiche.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--secondi piatti-->
+            <div class="dish-category" id="secondi-piatti">
+
+                <div class="dish-card">
+                    <img src="images/bistecca-toscana.jpg" alt="Bistecca alla Fiorentina">
+                    <div class="dish-card-content">
+                        <h3>Bistecca alla Fiorentina</h3>
+                        <p>Pregiata bistecca di manzo cotta alla brace, con una crosta dorata all'esterno e un cuore
+                            tenero e succoso, servita con olio extravergine d'oliva e rosmarino.</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <img src="images/peposo-impruneta.jpg" alt="Peposo Impruneta">
+
+                    <div class="dish-card-content">
+                        <h3>Peposo dell'Impruneta</h3>
+                        <p>Tradizionale stufato toscano di manzo, cotto lentamente nel vino rosso con abbondante
+                            pepe nero e aglio, fino a diventare tenero e saporito.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--dolci-->
+        <div class="dish-category" id="dolci">
+            <div class="dish-card">
+                <img src="images/catucci-toscani.jpg" alt="Cantucci Toscani">
+                <div class="dish-card-content">
+                    <h3>Cantucci e Vin Santo</h3>
+                    <p>Biscotti tradizionali toscani alle mandorle, croccanti e dorati, serviti con un calice di Vin
+                        Santo, il tipico vino dolce toscano.</p>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="images/castagnaccio.jpg" alt="Castagnaccio">
+
+                <div class="dish-card-content">
+                    <h3>Castagnaccio</h3>
+                    <p>Dolce tradizionale toscano preparato con farina di castagne, pinoli, uvetta e rosmarino, dal
+                        sapore rustico e autentico.</p>
+                </div>
+            </div>
+        </div>
+
+        </div>
+        <button class="back-to-menu" type="button">Torna al Menù</button>
+
+    </section>
+
+
+    <!--GALLERY SECTION-->
+
+
+    <section class="gallery" id="galleria">
+        <div class="gallery-heading">
+            <span>LA NOSTRA ATMOSFERA</span>
+            <h2>Un Assaggio della Toscana</h2>
+        </div>
+        <div class="gallery-grid">
+            <img src="images/toscanaimg1.jpg" alt="Interno rustico di un ristorante toscano">
+            <img src="images/toscanaimg2.jpg" alt="Tavola apparecchiata in stile tradizionale toscano">
+            <img src="images/toscanaimg3.jpg" alt="Tavolo in legno preparato per una cena toscana">
+            <img src="images/toscanaimg4.jpg" alt="Tavola rustica decorata con elementi naturali">
+
+        </div>
+
+    </section>
+
+    <!--RESERVATION section-->
+
+    <section class="reservation" id="prenotazioni">
+        <div class="reservation-heading">
+            <span>PRENOTA LA TUA ESPERIENZA</span>
+            <h2>Riserva il Tuo Tavolo</h2>
+        </div>
+
+
+        <form id="reservation-form">
+
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Il tuo nome" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="La tua email" required>
+
+
+            <label for="date">Data della prenotazione</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Orario della prenotazione</label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="guests">Numero di persone</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" required>
+
+            <button type="submit">Prenota Ora</button>
+
+        </form>
+        <div class="success-message" id="success-message">
+            <h3>Prenotazione ricevuta!</h3>
+            <p></p>
+        </div>
+
+
+    </section>
+
+    <!--CONTATTI-->
+
+    <section class="contact" id="contatti">
+        <div class="contact-heading">
+            <span>VIENI A TROVARCI</span>
+            <h2>Contattaci</h2>
+            <p>Saremo felici di accoglierti nel nostro ristorante.</p>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <h3>Indirizzo</h3>
+                <p>Toscana, Italia</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Telefono</h3>
+                <p>+39 000 000 0000</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Email</h3>
+                <p>info@verdea.it</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!--FOOTER-->
+
+    <footer class="footer" id="footer">
+        <div class="footer-brand">
+            <a href="#home" class="logo">VÉRDEA</a>
+            <p>
+                La tradizione toscana, il gusto autentico
+                e la passione per la buona cucina.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#chi-siamo">Chi Siamo</a>
+            <a href="#menu">Menù</a>
+            <a href="#galleria">Galleria</a>
+            <a href="#contatti">Contatti</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 VÉRDEA. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

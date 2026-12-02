@@ -1,0 +1,766 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --forest-green: #263D32;
+    --olive: #66765A;
+    --cream: #F3EFE4;
+    --gold: #E2BE75;
+    --espresso: #332C26;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cream);
+    color: var(--espresso);
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--forest-green);
+    padding: 20px 60px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: var(--cream);
+    font-weight: 600;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 2px;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+ul a {
+    color: var(--cream);
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+ul a:hover {
+    color: var(--gold);
+}
+
+.nav-button {
+    background-color: var(--gold);
+    color: var(--cream);
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: var(--olive);
+}
+
+/* HERO SECTION */
+
+.hero {
+    position: relative;
+    background-color: var(--forest-green);
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image:
+        linear-gradient(rgba(38, 61, 50, 0.65), rgba(38, 61, 50, 0.65)),
+        url("images/tuscany-hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    color: var(--cream);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 600;
+}
+
+.hero p {
+    color: var(--cream);
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.hero-button {
+    background-color: var(--gold);
+    color: var(--forest-green);
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: var(--olive);
+    color: var(--cream);
+    cursor: pointer;
+}
+
+
+/* CHI-SIAMO SECTION */
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 8%;
+
+    min-height: 80vh;
+    background-color: var(--cream);
+}
+
+.about-content {
+    width: 40%;
+    padding-right: 20px;
+}
+
+.about-content span {
+    color: var(--olive);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.about-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 46px;
+    font-weight: 600;
+    color: var(--forest-green);
+    margin-top: 20px;
+}
+
+.about-content p {
+
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--espresso);
+    margin-top: 20px;
+}
+
+.about-image {
+
+    width: 60%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center center;
+}
+
+
+/* MENU SECTION */
+
+.menu {
+    padding: 100px 8%;
+    background-color: var(--forest-green);
+   
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.menu-heading span {
+    color: var(--gold);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.menu-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 46px;
+    font-weight: 600;
+    color: var(--cream);
+    margin-top: 8Ppx;
+}
+.menu-heading h2::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:2px;
+    background-color:var(--gold);
+    margin: 20px auto 0;
+}
+.menu-categories{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+.menu-category{
+    background-color:var(--cream);
+    border:none;
+    padding:0;
+    border-radius:12px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:0.3s;
+}
+.menu-category.active{
+       border: 2px solid var(--gold);
+    box-shadow: 0 0 15px rgba(226, 190, 117, 0.4);
+}
+.menu-category img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+    
+}
+.menu-category h3{
+    color:var(--forest-green);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    padding: 18px;
+}
+.menu-category:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.menu-dishes{
+    margin-top:45px;
+}
+.dish-category{
+   display: none;
+    grid-template-columns: repeat(2, minmax(0, 400px));
+    justify-content:center;
+    gap: 25px;
+    padding: 10px;
+    
+}
+.dish-card{
+    background-color:var(--cream);
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+}
+.dish-card img{
+    width:100%;
+    height:220px;
+    object-fit: cover;
+    display:block;
+}
+.dish-card-content {
+    padding: 25px;
+    text-align:center;
+}
+.dish-card-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--forest-green);
+    margin-bottom: 12px;
+}
+.dish-card-content p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--espresso);
+}
+.dish-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* GALLERY SECTION */
+
+.gallery {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.gallery-heading {
+    margin-bottom: 50px;
+
+}
+
+.gallery-heading span {
+    font-size: 18px;
+    color: var(--olive);
+    letter-spacing: 3px;
+}
+
+.gallery-heading h2 {
+    font-size: 46px;
+    color: var(--forest-green);
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* RESERVATION SECTION */
+
+.reservation {
+    background-color: var(--forest-green);
+    padding: 100px 8%;
+}
+
+.reservation-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.reservation-heading span {
+    color: var(--gold);
+    font-size: 18px;
+    letter-spacing: 3px;
+}
+
+.reservation-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 46px;
+    color: var(--cream);
+    margin-top: 15px;
+}
+
+.reservation form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.reservation form label {
+    color: var(--cream);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.reservation form input {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 12px;
+}
+
+.reservation form input:focus {
+    outline: none;
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 8px rgba(226, 190, 117, 0.45);
+}
+
+.reservation form button {
+    background-color: var(--gold);
+    color: var(--forest-green);
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top:25px;
+    transition: 0.3s;
+}
+.reservation form button:hover{
+    background-color: var(--olive);
+    color: var(--cream);
+}
+
+/* CONTATTI */
+
+.contact{
+    background-color: var(--cream);
+    padding:80px 8%;
+}
+
+.contact-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.contact-heading span{
+    color: var(--olive);
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:3px;
+}
+.contact-heading h2{
+    font-family: 'Cormorant Garamond', serif;
+    font-size:46px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+.contact-heading h2::after{
+    content:"";
+    display:block;
+    width:70px;
+    height:2px;
+    background-color:var(--gold);
+    margin:15px auto 0;
+}
+.contact-heading p{
+    font-size:15px;
+    color:var(--espresso);
+    margin-top:20px;
+    line-height:1.8;
+}
+
+.contact-info{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    gap:30px;
+    text-align: center;
+}
+.contact-item{
+    padding:25px;
+    border: 1px solid rgba(226, 190, 117, 0.6);
+    border-radius: 12px;
+}
+
+.contact-item h3{
+    color:var(--forest-green);
+    font-family: 'Cormorant Garamond', serif;
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.contact-item p{
+    color:var(--espresso);
+    font-size:14px;
+    line-height:1.7;
+}
+.success-message {
+    display: none;
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: var(--forest-green);
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.success-message h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.success-message p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--cream);
+}
+
+/* FOOTER */
+
+.footer{
+    background-color:var(--forest-green);
+    color:var(--cream);
+    padding: 60px 8% 25px;
+}
+.footer-brand{
+    text-align:center;
+    margin-bottom:35px;
+}
+.footer-brand p{
+    color:var(--cream);
+    font-size:16px;
+    line-height:1.8;
+    margin-top:15px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+.footer-links a{
+    color:var(--cream);
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+.footer-links a:hover{
+    color:var(--gold);
+}
+.footer-bottom{
+    text-align:center;
+    border-top:1px solid rgba(243, 239, 228, 0.25);
+    padding-top: 20px;
+}
+.footer-bottom p{
+    color:var(--cream);
+    font-size:13px;
+    opacity:0.7;
+}
+.back-to-menu{
+    background-color: var(--cream);
+    color:var(--forest-green);
+    border:1px solid var(--gold);
+    padding:12px 20px;
+    border-radius:5px;
+    font-size:15px;
+    font-weight:600;
+    display:block;
+    margin: 30px auto 0;
+    transition: 0.3s ease;
+    display:none;
+}
+
+.back-to-menu:hover{
+    background-color: var(--forest-green);
+    color: var(--cream);
+
+}
+/*MEDIA QUERY */
+
+@media (max-width: 1024px){
+    nav ul {
+    gap: 18px;
+}
+.about-content h2 {
+    font-size: 38px;
+}
+
+.about-image img {
+    height: 380px;
+}
+.menu-categories {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.dish-category {
+    gap: 20px;
+}
+.gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+.reservation-heading h2 {
+    font-size: 38px;
+}
+.contact-info {
+    gap: 20px;
+}
+
+.contact-item {
+    padding: 20px;
+}
+}
+
+@media (max-width: 600px) {
+header {
+    padding: 18px 20px;
+}
+nav {
+    flex-direction: column;
+    gap: 20px;
+}
+nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.nav-button {
+    padding: 10px 18px;
+    font-size: 14px;
+}
+.hero h1 {
+    font-size: 42px;
+}
+.hero p {
+    font-size: 15px;
+    text-align: center;
+    padding: 0 20px;
+}
+.hero {
+    min-height: 70vh;
+    padding: 40px 20px;
+}
+
+    .hero h1 {
+        font-size: 42px;
+        text-align: center;
+    }
+
+    .hero p {
+        font-size: 15px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    /* ABOUT */
+    .about {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 30px;
+    }
+
+    .about-content {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    /* MENU */
+    .menu {
+        padding: 60px 20px;
+    }
+
+    .menu-heading h2 {
+        font-size: 34px;
+    }
+
+    .menu-categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .menu-category img {
+        height: 150px;
+    }
+
+    .menu-category h3 {
+        font-size: 19px;
+        padding: 12px 5px;
+    }
+
+    .menu-dishes {
+        margin-top: 45px;
+    }
+
+    .dish-category {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0;
+    }
+
+    .dish-card img {
+        height: 230px;
+    }
+
+    .dish-card-content {
+        padding: 20px;
+    }
+
+    .dish-card-content h3 {
+        font-size: 25px;
+    }
+
+    /* GALLERY */
+    .gallery {
+        padding: 60px 20px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery-grid img {
+        height: 280px;
+    }
+
+    /* RESERVATION */
+    .reservation {
+        padding: 60px 20px;
+    }
+
+    .reservation-heading h2 {
+        font-size: 34px;
+    }
+
+    .reservation form {
+        width: 100%;
+    }
+
+    /* CONTACT */
+    .contact {
+        padding: 60px 20px;
+    }
+
+    .contact-heading h2 {
+        font-size: 34px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-item {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 45px 20px 20px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        text-align: center;
+    }
+}
